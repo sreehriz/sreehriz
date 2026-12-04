@@ -27,14 +27,6 @@ I am a passionate developer focused on the intersection of Artificial Intelligen
 
 ---
 
-<!-- ⚽ GitFut Player Card -->
-<p align="center">
-  <a href="https://gitfut.com/sreehriz?country=in" target="_blank">
-    <img src="https://gitfut.com/sreehriz/opengraph-image" alt="GitFut Player Card" width="500" />
-  </a>
-</p>
-
----
 
 ## 🧠 About Me
 
